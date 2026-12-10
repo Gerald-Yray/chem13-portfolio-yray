@@ -1,0 +1,25 @@
+AI Use Disclosure
+
+AI Tools Used: ChatGPT (GPT-6)
+
+1. Case 1 - Banana Oil: Fischer Esterification of Isoamyl Alcohol
+
+ChatGPT: Used as learning support to check the statistical interpretation, including the factorial effects, ANOVA results, model equations, diagnostic plots, and the interaction between reflux time and acid-to-alcohol ratio. ChatGPT also gave recommendations for improving the wording of the statistical discussion, the chemical explanation of the results, and the statement of the model's limitations, particularly regarding curvature and the identification of the optimum conditions.
+
+2. Case 2 - Aspirin: Acetylation of Salicylic Acid
+
+ChatGPT: Used as learning support to check the interpretation of the significant factors and interaction effects and the consistency of the conclusions with the experimental results. ChatGPT also helped point out possible inconsistencies and gave recommendations for improving the discussion of the corrected data, particularly the verified 67.4% response value. Recommendations were provided to improve the clarity of the statistical interpretation and chemical explanation.
+
+3. Case 3 - Glucose from Cassava Starch
+
+ChatGPT: Used as learning support to check the interpretation of the factorial effects, ANOVA results, curvature test, and model equation. ChatGPT also gave recommendations for clarifying the limitations of the first-order model, checking the consistency of the reported statistical values, explaining the significance of curvature, and improving the discussion of the chemical processes involved in glucose production.
+
+4. Case 4 - SN1 Solvolysis of 2-Chloro-2-methylpropane
+
+ChatGPT: Used as learning support to check the interpretation of the raw-scale and natural-log (ln) analyses, including the ANOVA results, model equations, diagnostic checks, and significant factors. ChatGPT also helped review the justification for the logarithmic transformation and the reliability of the model, and gave recommendations for improving the discussion of multiplicative effects, apparent activation energy, and experimental limitations.
+
+Overall AI Use
+
+ChatGPT was used for explaining statistical ideas, checking the consistency of the reported values and interpretations, identifying possible errors or discrepancies, and giving recommendations for improving the wording, organization, scientific explanations, and conclusions of the analysis portfolio.
+
+ChatGPT was not used to analyze the case data. The designs, data entry, computations, and statistical analyses were done by me, and the experimental data were not modified by ChatGPT. The final decisions regarding the content, corrections, and presentation of the portfolio were made by me, who remains responsible for the correctness of every number, model, and explanation.
